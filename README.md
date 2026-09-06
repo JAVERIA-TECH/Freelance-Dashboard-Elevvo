@@ -147,12 +147,6 @@ Clone the repository:
 git clone https://github.com/JAVERIA-TECH/Price-Calculator.git
 ```
 
-Move into the project directory:
-
-```bash
-cd Price-Calculator
-```
-
 Install dependencies:
 
 ```bash
